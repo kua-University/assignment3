@@ -4,7 +4,7 @@
 **Project Scenario:** Simple E-Commerce Website  
 **Team Setup:** Individual Mock Sprint (simulating roles: Product Owner, Scrum Master, Development Team)  
 **Project Management Tool:** Trello  
-**Trello Board Link:** https://trello.com/invite/b/6b34533b654cbf7010c24acb/ATTI773b08983e21a2b6e8d2814b9e30571dD8F23A92/mock-agile-sprint-e-commerce-website
+**Trello Board Link:** https://trello.com/invite/b/6b3468b523828642f7b2780a/ATTI79ec752078be4e747fdba5292ffd5f47E931EC38/agile-sprinte-commerce-website
 
 ---
 
